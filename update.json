@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "1.13.59",
+  "versionCode": 96,
+  "versionName": "1.13.60",
   "apkUrl": "https://remikrysiak-rgb.github.io/Rota-Team/RotaTeam.apk",
-  "sha256": "777442dad4ea0358a21b321163aaa6a95b7b96c3c7435f166ab64defffd6bf4c",
-  "notes": "PL: Imię i liczba zmian przed wolnym w wybranych tekstach, krótkie teksty przed większymi świętami oraz cieplejszy refleks na powiększonym logo. EN: Occasional first-name and work-streak messages, festive lead-ins, and a warmer glint on the enlarged logo."
+  "sha256": "ea073fc1b61cc4ebef62edafb514e2b8db80d477b3386521d1dbef37587bb20c",
+  "notes": "PL: Poprawiony drugi poranny budzik i niezależny alarm po 15 minutach OFF TASK. Kontrola uprawnień, status alarmu, test za minutę i ponawianie uruchomienia dźwięku. EN: Fixed the second morning alarm and improved the separate 15-minute OFF TASK alarm with permission checks, readiness status, a one-minute test and sound retry."
 }
