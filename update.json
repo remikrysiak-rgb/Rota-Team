@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "1.13.60",
+  "versionCode": 98,
+  "versionName": "1.13.62",
   "apkUrl": "https://remikrysiak-rgb.github.io/Rota-Team/RotaTeam.apk",
-  "sha256": "ea073fc1b61cc4ebef62edafb514e2b8db80d477b3386521d1dbef37587bb20c",
-  "notes": "PL: Poprawiony drugi poranny budzik i niezależny alarm po 15 minutach OFF TASK. Kontrola uprawnień, status alarmu, test za minutę i ponawianie uruchomienia dźwięku. EN: Fixed the second morning alarm and improved the separate 15-minute OFF TASK alarm with permission checks, readiness status, a one-minute test and sound retry."
+  "sha256": "463b5ad36578951ecdd8c97dbb384a42c9517e73998510df482847112c079904",
+  "notes": "PL • Animowany pasek, historia z korektą czasu i ostrzeżenia o limicie. Przy 40 h pracy masz 2 h 30 min OFF TASK. Nadgodziny zwiększają limit. Osobny alarm dzwoni po 15 minutach.\nEN • Animated bar, editable session history and limit alerts. A 40-hour week gives you 2 h 30 min of OFF TASK time. Overtime increases the allowance. A separate alarm rings after 15 minutes.\nRO • Bară animată, istoric editabil și alerte de limită. La 40 de ore de lucru ai 2 h 30 min de OFF TASK. Orele suplimentare cresc limita. O alarmă separată sună după 15 minute.\nHI • एनिमेटेड बार, सत्र का समय सुधारने की सुविधा और सीमा की चेतावनियाँ। 40 घंटे के काम पर 2 घंटे 30 मिनट का OFF TASK समय मिलता है। ओवरटाइम से सीमा बढ़ती है। 15 मिनट बाद अलग अलार्म बजता है।\nLT • Animuota juosta, redaguojama seansų istorija ir įspėjimai. Už 40 darbo valandų skiriamos 2 val. 30 min. OFF TASK laiko. Viršvalandžiai didina limitą. Po 15 minučių skamba atskiras signalas.\nML • ചലിക്കുന്ന ബാർ, സമയം തിരുത്താവുന്ന സെഷൻ ചരിത്രം, പരിധി അറിയിപ്പുകൾ. 40 മണിക്കൂർ ജോലിക്ക് 2 മണിക്കൂർ 30 മിനിറ്റ് OFF TASK ലഭിക്കും. ഓവർടൈം ചെയ്താൽ പരിധി കൂടും. 15 മിനിറ്റിന് ശേഷം പ്രത്യേക അലാറം മുഴങ്ങും."
 }
